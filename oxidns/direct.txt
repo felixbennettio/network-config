@@ -75924,6 +75924,7 @@ domain:s5ex.com
 domain:s5s5.me
 domain:s6uu.com
 domain:s72c.com
+domain:s8.pw
 domain:s936.com
 domain:s9377.com
 domain:s98s2.com
