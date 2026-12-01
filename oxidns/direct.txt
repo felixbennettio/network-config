@@ -85839,7 +85839,6 @@ domain:tenxapp.com
 domain:tenxcloud.com
 domain:tenxcloud.net
 domain:tenyn.com
-domain:teo-rum.com
 domain:teoacc.com
 domain:teoacc.net
 domain:teodns.com

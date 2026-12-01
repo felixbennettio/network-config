@@ -3,6 +3,7 @@
 # Derived from ai.list; edit ai_add.list for manual additions.
 # Domain rules only. Use the root-level list for traffic routing and IP rules.
 
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
@@ -126,6 +127,7 @@ DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com

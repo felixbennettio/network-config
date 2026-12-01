@@ -19854,7 +19854,6 @@ domain:openbase.com
 domain:openbook.org.tw
 domain:opencas.io
 domain:openclaw.ai
-domain:opencode.ai
 domain:opencollective.com
 domain:opencreate.org
 domain:opencritic.com
@@ -21434,6 +21433,7 @@ domain:promonsterbeatsbydre.com
 domain:prompthero.com
 domain:pron.guru
 domain:property.com.au
+domain:propertyguru.com
 domain:propertysex.com
 domain:proporn.com
 domain:proptiger.com

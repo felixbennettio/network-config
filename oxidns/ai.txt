@@ -4,6 +4,7 @@
 # DOMAIN -> full:, DOMAIN-SUFFIX -> domain:, DOMAIN-KEYWORD -> keyword:.
 # IP rules are intentionally omitted because OxiDNS domain_set matches qname only.
 
+full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 full:ai.google.dev
 full:aicode.googleapis.com
 full:aida.googleapis.com
@@ -127,6 +128,7 @@ domain:openai.com
 domain:openaiapi-site.azureedge.net
 domain:openaicom.imgix.net
 domain:openart.ai
+domain:opencode.ai
 domain:perplexity.ai
 domain:poe.com
 domain:proactivebackend-pa.googleapis.com
