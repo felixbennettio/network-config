@@ -41,7 +41,6 @@ full:apkmirror.disqus.com
 full:apl-hamivideo.cdn.hinet.net
 full:apm-misaka.biliapi.net
 full:apple-tv-plus-press.apple.com
-full:apple.com.akadns.net
 full:appsgenaiserver-pa.clients.google.com
 full:appsgenaiserver-pa.clients6.google.com
 full:appsgenaiserver-pa.googleapis.com
@@ -94,7 +93,6 @@ full:clients1.google.com
 full:cloudaicompanion.googleapis.com
 full:cloudsync-prod.s3.amazonaws.com
 full:community.oneplus.com
-full:configuration-lb.ls-apple.com.akadns.net
 full:copilot-workspace.githubnext.com
 full:copilotprodattachments.blob.core.windows.net
 full:courses.myecnu.org
@@ -393,7 +391,6 @@ full:psg-int-eastus.cloudapp.net
 full:pubg1.battleye.com
 full:public-us-pingsx.api.clonoth.com
 full:publicca.googleapis.com
-full:push-apple.com.akadns.net
 full:pvr-hamivideo.cdn.hinet.net
 full:q676790b.pmhcjk.com
 full:rabbit-hole-1.gitbook.io
@@ -739,7 +736,6 @@ full:wwis-dubc1-vip96.adobe.com
 full:wwis-dubc1-vip97.adobe.com
 full:wwis-dubc1-vip98.adobe.com
 full:wwis-dubc1-vip99.adobe.com
-full:www-cdn.icloud.com.akadns.net
 full:www.7-eleven.com
 full:www.7now.com
 full:www.alicesw.com
@@ -2180,6 +2176,7 @@ domain:alibabacloud.com.hk
 domain:alibabacloud.com.my
 domain:alibabacloud.com.sg
 domain:alibabacloud.com.tw
+domain:alibabacloudsso.com
 domain:alicejapan.co.jp
 domain:alicloud.com
 domain:aliengu.com
@@ -23402,6 +23399,7 @@ domain:sing-box.app
 domain:sing-box.sagernet.org
 domain:sing4.lat
 domain:sing68.com
+domain:singaporeair.com
 domain:singaporepools.com.sg
 domain:singfortibet.com
 domain:singlelogin.app

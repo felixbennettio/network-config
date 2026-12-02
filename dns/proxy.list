@@ -40,7 +40,6 @@ DOMAIN,apkmirror.disqus.com
 DOMAIN,apl-hamivideo.cdn.hinet.net
 DOMAIN,apm-misaka.biliapi.net
 DOMAIN,apple-tv-plus-press.apple.com
-DOMAIN,apple.com.akadns.net
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -93,7 +92,6 @@ DOMAIN,clients1.google.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,community.oneplus.com
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,courses.myecnu.org
@@ -392,7 +390,6 @@ DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,pubg1.battleye.com
 DOMAIN,public-us-pingsx.api.clonoth.com
 DOMAIN,publicca.googleapis.com
-DOMAIN,push-apple.com.akadns.net
 DOMAIN,pvr-hamivideo.cdn.hinet.net
 DOMAIN,q676790b.pmhcjk.com
 DOMAIN,rabbit-hole-1.gitbook.io
@@ -738,7 +735,6 @@ DOMAIN,wwis-dubc1-vip96.adobe.com
 DOMAIN,wwis-dubc1-vip97.adobe.com
 DOMAIN,wwis-dubc1-vip98.adobe.com
 DOMAIN,wwis-dubc1-vip99.adobe.com
-DOMAIN,www-cdn.icloud.com.akadns.net
 DOMAIN,www.7-eleven.com
 DOMAIN,www.7now.com
 DOMAIN,www.alicesw.com
@@ -2179,6 +2175,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicejapan.co.jp
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,aliengu.com
@@ -23401,6 +23398,7 @@ DOMAIN-SUFFIX,sing-box.app
 DOMAIN-SUFFIX,sing-box.sagernet.org
 DOMAIN-SUFFIX,sing4.lat
 DOMAIN-SUFFIX,sing68.com
+DOMAIN-SUFFIX,singaporeair.com
 DOMAIN-SUFFIX,singaporepools.com.sg
 DOMAIN-SUFFIX,singfortibet.com
 DOMAIN-SUFFIX,singlelogin.app
