@@ -14,6 +14,7 @@ full:app.viayoo.com
 full:aterm.me
 full:b23.tv
 full:cdnstatic.tencentcs.com
+full:challenges.cloudflare-cn.com
 full:comet.jianguoyun.com
 full:console.gl-inet.com
 full:ctdsb.clouddiffuse.xyz
@@ -35934,6 +35935,7 @@ domain:gdokpackaging.com
 domain:gdolai.com
 domain:gdou.com
 domain:gdpace.com
+domain:gdpass.com
 domain:gdpcdz.com
 domain:gdpdd.com
 domain:gdpengquan.com
@@ -37583,6 +37585,7 @@ domain:goozp.com
 domain:gopedu.com
 domain:goplaycn.com
 domain:gopos.hk
+domain:goproxy.cn
 domain:goproxy.io
 domain:goregxa.com
 domain:gorichox.com
@@ -40864,6 +40867,7 @@ domain:gzmould.com
 domain:gzmpc.com
 domain:gzmri.com
 domain:gzmstech.com
+domain:gzmtr.cc
 domain:gzmtr.com
 domain:gzmtrticket.com
 domain:gzmylike.com
@@ -78192,6 +78196,7 @@ domain:shangpuzhan.com
 domain:shangquanquan.com
 domain:shangque.com
 domain:shangrao-marathon.com
+domain:shangri-la.com
 domain:shangshaban.com
 domain:shangshancm.com
 domain:shangshang.com
@@ -78735,6 +78740,7 @@ domain:shenzheninvestment.com
 domain:shenzhenjgw.com
 domain:shenzhenlianhua.com
 domain:shenzhenmakerfaire.com
+domain:shenzhenmc.com
 domain:shenzhenshouxin.com
 domain:shenzhenshuixie.com
 domain:shenzhentong.com
@@ -102355,6 +102361,7 @@ domain:yoyojlb.com
 domain:yoyokko.com
 domain:yoyoogo.com
 domain:yoyosc.com
+domain:yoyoticket.com
 domain:yoyotown.com
 domain:yoyou.com
 domain:yoytang.com
