@@ -1051,7 +1051,6 @@ domain:2kct.onl
 domain:2kgames.com
 domain:2ksports.com
 domain:2kweb.online
-domain:2lib.org
 domain:2lipstube.com
 domain:2shared.com
 domain:2w.ru
@@ -1105,7 +1104,6 @@ domain:3dtin.net
 domain:3go.fun
 domain:3hentai.net
 domain:3lateral.com
-domain:3lib.net
 domain:3movs.com
 domain:3movs.xyz
 domain:3naked.com
@@ -3181,7 +3179,6 @@ domain:arphic.com
 domain:arphic.com.cn
 domain:arphic.com.tw
 domain:arstechnica.net
-domain:art1lib.com
 domain:art4tibet1998.org
 domain:artcam.com
 domain:artcamexpress.com
@@ -3772,7 +3769,6 @@ domain:b-ok.africa
 domain:b-ok.asia
 domain:b-ok.cc
 domain:b-ok.global
-domain:b-ok.org
 domain:b0ne.com
 domain:b2c-digest.ru
 domain:b37mrtl.ru
@@ -5371,7 +5367,6 @@ domain:book-catalog.ru
 domain:book.com.tw
 domain:book18.org
 domain:book1917.live
-domain:book4you.org
 domain:bookbrainz.org
 domain:bookclubcorner.com
 domain:bookclubgirl.com
@@ -5386,10 +5381,8 @@ domain:bookmybridgestonetyre.com
 domain:books.com.tw
 domain:booksc.eu
 domain:booksc.me
-domain:booksc.org
 domain:booksc.xyz
 domain:bookshome.info
-domain:bookshome.net
 domain:bookshome.world
 domain:booksinprint.com
 domain:bookstagram.com
@@ -6288,7 +6281,6 @@ domain:ceskeporno.cz
 domain:cex.io
 domain:cf-ipfs.com
 domain:cf-vanguard.com
-domain:cfake.com
 domain:cfargotunnel.com
 domain:cfblob.com
 domain:cfd-tv.com
@@ -7559,7 +7551,6 @@ domain:de-rt.org
 domain:de-rtnews.com
 domain:de-rtnews.net
 domain:de-sci.org
-domain:de1lib.org
 domain:deadhouse.org
 domain:deadline.com
 domain:deaftone.com
@@ -11290,7 +11281,6 @@ domain:gcc.org.hk
 domain:gcdn.co
 domain:gcld-line.com
 domain:gclooney.com
-domain:gclubs.com
 domain:gcmasia.com
 domain:gcolle.net
 domain:gcore.com
@@ -11462,7 +11452,6 @@ domain:getwsone.com
 domain:getzola.org
 domain:gfacecbook.com
 domain:gfarchive.com
-domain:gfashion.com
 domain:gfbv.de
 domain:gfgold.com.hk
 domain:gfiber.com
@@ -11703,7 +11692,6 @@ domain:gnai-dh.sbs
 domain:gnailapp.sbs
 domain:gnc.com
 domain:gnci.org.hk
-domain:gnews.org
 domain:gnom-cham.com
 domain:gnome.org
 domain:gnu.org
@@ -12248,7 +12236,6 @@ domain:gsuite.com
 domain:gt536.top
 domain:gtricks.com
 domain:gts-vpn.com
-domain:gtv.org
 domain:gtv1.org
 domain:gtvmediagroupfairfund.com
 domain:gu-chu-sum.org
@@ -12854,7 +12841,6 @@ domain:hikosen.co.jp
 domain:hilive.tv
 domain:hilostripper.com
 domain:himalaya.com
-domain:himalaya.exchange
 domain:himalayan-foundation.org
 domain:himalayanglacier.com
 domain:himemix.com
@@ -12890,7 +12876,6 @@ domain:hk-pub.com
 domain:hk.gradconnection.com
 domain:hk.jiepang.com
 domain:hk01.com
-domain:hk1lib.org
 domain:hk32168.com
 domain:hka8964.wordpress.com
 domain:hkacg.com
@@ -16038,7 +16023,6 @@ domain:librewolf.dev
 domain:librewolf.net
 domain:libsolutions.app
 domain:libsolutions.domains
-domain:libsolutions.net
 domain:libsyn.com
 domain:licdn.com
 domain:licensebuttons.net
@@ -16445,7 +16429,6 @@ domain:m.slandr.net
 domain:m12.vc
 domain:m2m.com
 domain:m8008.com
-domain:ma1lib.org
 domain:maa.plus
 domain:mabbank.com
 domain:mac-mini.com
@@ -17038,7 +17021,6 @@ domain:megapornfreehd.com
 domain:megaporno.com.br
 domain:megapornpics.com
 domain:megaproxy.com
-domain:megarotic.com
 domain:megas4.com
 domain:megasrv.de
 domain:megatech-it.ru
@@ -20368,6 +20350,7 @@ domain:paysitesreviews.net
 domain:paywb.com
 domain:paywb.ru
 domain:payypal.com
+domain:payzonaecom.com
 domain:pbabes.com
 domain:pbjar1205.pro
 domain:pbs.org
@@ -21615,6 +21598,7 @@ domain:qcmod.xyz
 domain:qcomgeo2.com
 domain:qctconnect.com
 domain:qdiehzz7.me
+domain:qgcmz.com
 domain:qgirl.com.tw
 domain:qi-gong.me
 domain:qianbai.tw
@@ -22276,14 +22260,12 @@ domain:rocmgov.org
 domain:rojo.com
 domain:roku.com
 domain:rokutime.com
-domain:rolfoundation.org
 domain:rolia.net
 domain:rolls-roycecullinan.com
 domain:rolls-roycemotorcars.com
 domain:rolls-roycemotorcarsna.com
 domain:roloflix.com
 domain:roloxxx.com
-domain:rolsociety.org
 domain:romanovs100.com
 domain:romantic-sex-video.com
 domain:ronjoneswriter.com
@@ -22780,6 +22762,7 @@ domain:search.aol.com
 domain:search.com
 domain:search.xxx
 domain:search.yahoo.co.jp
+domain:searchgpt.com
 domain:searchlightpictures.com
 domain:searchtruth.com
 domain:searx.me
@@ -23106,7 +23089,6 @@ domain:sftuk.org
 domain:sfunpay.com
 domain:sfx.ms
 domain:sg120.me
-domain:sg1lib.org
 domain:sgcheck.ru
 domain:sgp1.fun
 domain:sgr.com.br
@@ -27510,6 +27492,7 @@ domain:wadax.ne.jp
 domain:waffle1999.com
 domain:wahas.com
 domain:waifu2x.net
+domain:waifulabs.com
 domain:waigaobu.com
 domain:waikeung.org
 domain:wailaike.net
@@ -28605,6 +28588,7 @@ domain:xn--r8jwklh769hk43amcfoyl3z3a.com
 domain:xn--ruq8a011kt6y.xn--hxt814e
 domain:xn--sgt856gbjl.cc
 domain:xn--sjqr38j.com
+domain:xn--tiq30f9x7a5ym3tz.com
 domain:xn--tkry91n.com
 domain:xn--u2u927b.com
 domain:xn--ubt498knmf.com
@@ -29576,7 +29560,6 @@ domain:z-lib.fm
 domain:z-lib.fo
 domain:z-lib.gd
 domain:z-lib.gl
-domain:z-lib.org
 domain:z-library.ec
 domain:z-library.se
 domain:z-library.sk
