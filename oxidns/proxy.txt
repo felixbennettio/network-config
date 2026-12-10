@@ -319,12 +319,9 @@ full:ntdofifreemobile-tgc.cdn.hinet.net
 full:ntdofifreepc-tgc.cdn.hinet.net
 full:ntdofifreetv-tgc.cdn.hinet.net
 full:ntdofifreevcpc-tgc.cdn.hinet.net
-full:ntp-b.nist.gov
-full:ntp-c.colorado.edu
-full:ntp-d.nist.gov
-full:ntp-wwv.nist.gov
 full:ntp.time.nl
 full:ntp.ubuntu.com
+full:ntp.ufe.cz
 full:ntp0.ntp-servers.net
 full:ntp1.ntp-servers.net
 full:ntp1.time.nl
@@ -507,6 +504,7 @@ full:static.siege-amazon.com
 full:staticasiafox.akamaized.net
 full:statics-marketingsites-eas-ms-com.akamaized.net
 full:statics-marketingsites-wcus-ms-com.akamaized.net
+full:stdtime.gov.hk
 full:steambroadcast.akamaized.net
 full:steamcdn-a.akamaihd.net
 full:steamcloudsweden.blob.core.windows.net
@@ -549,11 +547,16 @@ full:time-e-wwv.nist.gov
 full:time.apple.com
 full:time.asia.apple.com
 full:time.aws.com
+full:time.chu.nrc.ca
 full:time.cloudflare.com
 full:time.euro.apple.com
 full:time.facebook.com
 full:time.google.com
+full:time.hko.hk
 full:time.nist.gov
+full:time.nrc.ca
+full:time.smg.gov.mo
+full:time.ufe.cz
 full:time.windows.com
 full:time1.facebook.com
 full:time1.google.com
@@ -601,11 +604,7 @@ full:ubistatic9-a.akamaihd.net
 full:ulrichsweb.serialssolutions.com
 full:upos-bstar-mirrorakam.akamaized.net
 full:upos-bstar1-mirrorakam.akamaized.net
-full:ut1-time.colorado.edu
 full:ut1-wwv.nist.gov
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:uts-api.itunes.apple.com
 full:ve-dash-uk-live.akamaized.net
 full:ve-uhd-push-uk-live.akamaized.net
@@ -19331,7 +19330,6 @@ domain:ntp.se
 domain:ntp.t.ring.gr.jp
 domain:ntp.tohoku.ac.jp
 domain:ntp.tut.ac.jp
-domain:ntp.ufe.cz
 domain:ntp0.ring.gr.jp
 domain:ntp1.jst.mfeed.ad.jp
 domain:ntp1.plala.or.jp
@@ -21730,6 +21728,8 @@ domain:qwant.com
 domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
+domain:qwen.ai
+domain:qwenlm.ai
 domain:qx.net
 domain:qxbbs.org
 domain:qysg.cc
@@ -25366,7 +25366,6 @@ domain:timdir.com
 domain:time-messenger.ru
 domain:time.com
 domain:time.gov
-domain:time.nrc.ca
 domain:timefxapp.com
 domain:timeinc.net
 domain:timelinestoryteller.com
