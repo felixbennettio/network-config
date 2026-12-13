@@ -2,7 +2,6 @@ name: Sub-Store
 description: "同步配置的定时 cronexp: 55 23 * * *"
 icon: https://raw.githubusercontent.com/cc63/ICON/main/Sub-Store.png
 compat_arguments:
-  GitLabToken: ""
   # ability: http-client-policy
   cronexp: 55 23 * * *
   sync: "Sub-Store Sync"
@@ -75,7 +74,7 @@ scriptings:
   - http_request:
       name: Sub-Store Core
       match: ^https?:\/\/sub\.store\/((download)|api\/(preview|sync|(utils\/node-info)))
-      script_url: https://git.routeforge.zone/api/v4/projects/13/repository/files/modules%2Fegern%2Fscripts%2Fvendor%2Fsub-store-org%2FSub-Store%2Freleases%2Flatest%2Fdownload%2Fsub-store-1.min.js/raw?ref=main&private_token={{{GitLabToken}}}
+      script_url: https://rules.routeforge.zone/modules/egern/scripts/vendor/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js
       body_required: true
       max_size: 999999999
       timeout: 900
@@ -84,7 +83,7 @@ scriptings:
   - http_request:
       name: Sub-Store Simple
       match: ^https?:\/\/sub\.store
-      script_url: https://git.routeforge.zone/api/v4/projects/13/repository/files/modules%2Fegern%2Fscripts%2Fvendor%2Fsub-store-org%2FSub-Store%2Freleases%2Flatest%2Fdownload%2Fsub-store-0.min.js/raw?ref=main&private_token={{{GitLabToken}}}
+      script_url: https://rules.routeforge.zone/modules/egern/scripts/vendor/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js
       body_required: true
       max_size: 999999999
       timeout: 900
@@ -93,14 +92,14 @@ scriptings:
   - schedule:
       name: "{{{sync}}}"
       cron: "{{{cronexp}}}"
-      script_url: https://git.routeforge.zone/api/v4/projects/13/repository/files/modules%2Fegern%2Fscripts%2Fvendor%2Fsub-store-org%2FSub-Store%2Freleases%2Flatest%2Fdownload%2Fcron-sync-artifacts.min.js/raw?ref=main&private_token={{{GitLabToken}}}
+      script_url: https://rules.routeforge.zone/modules/egern/scripts/vendor/sub-store-org/Sub-Store/releases/latest/download/cron-sync-artifacts.min.js
       timeout: 900
       arguments:
         _compat.$argument: "sync_success_notify={{{sync_success_notify}}}"
   - schedule:
       name: "{{{produce}}}"
       cron: "{{{produce_cronexp}}}"
-      script_url: https://git.routeforge.zone/api/v4/projects/13/repository/files/modules%2Fegern%2Fscripts%2Fvendor%2Fsub-store-org%2FSub-Store%2Freleases%2Flatest%2Fdownload%2Fcron-sync-artifacts.min.js/raw?ref=main&private_token={{{GitLabToken}}}
+      script_url: https://rules.routeforge.zone/modules/egern/scripts/vendor/sub-store-org/Sub-Store/releases/latest/download/cron-sync-artifacts.min.js
       timeout: 900
       arguments:
         _compat.$argument: "sub={{{produce_sub}}}&col={{{produce_col}}}"

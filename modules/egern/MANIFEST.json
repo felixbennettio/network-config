@@ -12,7 +12,7 @@
       "path": "modules/egern/modules/ads/amap.sgmodule",
       "source_sha256": "ddb0972607d5b5862285c14d1be8e66bd1a00ee608fabbade0d78a92dce07551",
       "source_manifest_sha256": "32aa1dfd1775a49c8ba8cd8612e572a0bfd0c4e5f8859c921dbd15ade7eefe6e",
-      "sha256": "42605bff01286203ad2cd5208f739d6f12192f9f3031535bbf6640a756d08751"
+      "sha256": "143c2df4bea15de38b45765ddcb538c7c85cf9d83d6e4b88e16a1af50782d49e"
     },
     {
       "path": "modules/egern/modules/ads/baidu-netdisk.sgmodule",
@@ -42,7 +42,7 @@
       "path": "modules/egern/modules/ads/jd.sgmodule",
       "source_sha256": "1d82ae8629c67010df7609dd0e5e4a5c24d8e5067ce025200224e3711caf7ed8",
       "source_manifest_sha256": "1f4b45c93a36e7989570355162be0a3bbf6b194ad15a40f5d87f45dbac375c5f",
-      "sha256": "f87c3c677bac234f4df6e07ebec85ba48bdfef8d48e6503e81693619b371bf62"
+      "sha256": "223b4afd4dd762ac2a37ef1bc7e3c10aa6e0080ab74c776276864bdf6e3c6899"
     },
     {
       "path": "modules/egern/modules/ads/kelee-filter.sgmodule",
@@ -54,7 +54,7 @@
       "path": "modules/egern/modules/ads/netease-music.sgmodule",
       "source_sha256": "88a7a5a662f52e3ca7fb4214e93d1e4ab3874510c92efd84452aa97a4a3611cd",
       "source_manifest_sha256": "664c3262af5658e1c83d4bb64185c02ba509423f2c2dca009396a94f7729de31",
-      "sha256": "aafb3d7ccc2765199559df0f8611cab70e380ae557360e0adcf189d7584fd734"
+      "sha256": "bd38b087d8ee42dd10424ff77b24f44b65e2b71066add271ffe67edda1388c68"
     },
     {
       "path": "modules/egern/modules/ads/pinduoduo.sgmodule",
@@ -66,7 +66,7 @@
       "path": "modules/egern/modules/ads/qidian.sgmodule",
       "source_sha256": "a16fa48dee14506618cf10627d414fc81c648c504bbfd06ff338cdbb3dbf9207",
       "source_manifest_sha256": "de5f329dbe78e02219e573ee90c6b5fcc48e8b8ec7c66c98cfd83afaace19d84",
-      "sha256": "b9c32c024661fe5b7e422f2c9e9a3c9956bb6e61af245683bcf5b1a4bc4469e7"
+      "sha256": "acec1a88c2641c7085e184f747e683eb440e2b9f484203f39ca6c4860fa87c6c"
     },
     {
       "path": "modules/egern/modules/ads/quark.sgmodule",
@@ -78,7 +78,7 @@
       "path": "modules/egern/modules/ads/taobao.sgmodule",
       "source_sha256": "de4b7206395691f3f9440a8b4587f42de456cdc79faa5b7276bc95ae1373c24c",
       "source_manifest_sha256": "9a7300a3d95409fbe24a601d5ea71b2922f6d633c9d1e0e39323cb1e1c048f49",
-      "sha256": "27b77a7a71179a37ad8152b97a6574fdca15d90a3de6e66907ee52020551be4c"
+      "sha256": "047d631ac600bf9cd4735c845ba01966965e5aaa8c636449ecd4fbe08cdc2ce2"
     },
     {
       "path": "modules/egern/modules/ads/tencent-docs.sgmodule",
@@ -90,13 +90,13 @@
       "path": "modules/egern/modules/ads/tieba.sgmodule",
       "source_sha256": "fecd240baa3a5d0489235589411d4b460c7b84fac580d673ff864b7705f926bb",
       "source_manifest_sha256": "b9f745e7b1030007987d45d8668a0fdbc8693088eb49b24c8548348497394a71",
-      "sha256": "a797859cf677f459b7fc8e9eff8e7bfd67c50a349c5d5da1d760e5da08e15c33"
+      "sha256": "c3316e8695f4ed7ad7393e0e0259a314ab1ff2eb288d29ada066ffa77852aada"
     },
     {
       "path": "modules/egern/modules/ads/wechat-miniprogram.sgmodule",
       "source_sha256": "776ec8844c3515d14a5cbc345c17b3d02268e744d9798967f5ea1ba69ccd9256",
       "source_manifest_sha256": "776ec8844c3515d14a5cbc345c17b3d02268e744d9798967f5ea1ba69ccd9256",
-      "sha256": "858eb122c4af42a215c68a7c1f753c5c4a730673914bd1ffbb7dfdb0e98f6d99"
+      "sha256": "474433433465751055135b94f2b0569ccd516c7889ea7178bec1cae8c3215f20"
     },
     {
       "path": "modules/egern/modules/ads/wechat-official.sgmodule",
@@ -108,43 +108,43 @@
       "path": "modules/egern/modules/ads/weibo.sgmodule",
       "source_sha256": "9239e6c425f83919d905b998a40e3d231918f7f2a38574f5245e3a5e78019963",
       "source_manifest_sha256": "11693c668eb1f49c95f380120231fed2bef9c94233bfe91beec19586732dd0e0",
-      "sha256": "22b0a1164a8ad0669900280dd20964e8fb1766505f75f8f9d260ce1b00c25b94"
+      "sha256": "c05197cbae685090399c2db29bc5bf67d0bc6e2227d7fedb74c3c0f5fa577d89"
     },
     {
       "path": "modules/egern/modules/ads/xiaohongshu.sgmodule",
       "source_sha256": "7b4b2e63525e23e2c274dba70e8706e243b9a8ac28ca3bf6280f1c6892d9f1ac",
       "source_manifest_sha256": "94e8eca219a20956515bce176c8a1748fb0157a44513f3f665ab1aae030553a4",
-      "sha256": "6a0f9aff875e195bc72bff7edfc348dbc039f0c850c156e052c2e70c656b1b88"
+      "sha256": "6f65cd8ad5753f0fdec20c52b96d1bdbb0b6346b8bf6147a5ebdea1097e6064f"
     },
     {
       "path": "modules/egern/modules/ads/zhihu.sgmodule",
       "source_sha256": "52ba86c1f534b17012ab3be31969182b9e887190d605841fa2a47fe3a8d6b2de",
       "source_manifest_sha256": "47275f06ca4dd6a39d0682bde4249523b1b34e5ee9d55d1b8812c367abb7b5f3",
-      "sha256": "f00432caab8afacf303d2c1d5e28888bbe9df2af2091ff50d02e5a64e2789afc"
+      "sha256": "69b6534bdcb8c33e72a5344bc17c5efeba3c147f4763197f9428e9be948fcad8"
     },
     {
       "path": "modules/egern/modules/bilibili/BiliBili.ADBlock.sgmodule",
       "source_sha256": "cf18844bf03b3ca12025622cf08e0b196cd8badd5bf8832824da53a43a9976d8",
       "source_manifest_sha256": "cf18844bf03b3ca12025622cf08e0b196cd8badd5bf8832824da53a43a9976d8",
-      "sha256": "e7497fcd3e909bd9f1b58a5be67987af924c79cec85c0a5a08e0daac13624cd7"
+      "sha256": "f58d2872113ccf0684148fb74a909c92fe22da3c932467fa54fe1b66afe00c2d"
     },
     {
       "path": "modules/egern/modules/core/BoxJs.sgmodule",
       "source_sha256": "159fc76e4c03ca5af1eb495a0751abe8a69c8121e053229c6b78a27600299efd",
       "source_manifest_sha256": "e7b48d262a0b74bbba18c475fad4b2684a5986f5a8d593f219e8619c58854960",
-      "sha256": "d3e7061dcc4f38111d72e3a47042f6e8bfdefe64275e7b8da164e716b12501c2"
+      "sha256": "94e5e8da764668684ee866abe00c517e81d6b70ec5b0849efbc0a5a9260133b1"
     },
     {
       "path": "modules/egern/modules/core/Script-Hub.sgmodule",
       "source_sha256": "f426201ff4467610c8a213dc52b0d973c1bd6e7c5180c43cf6071d0f31369cee",
       "source_manifest_sha256": "c41f32a4be58b0103d27bebe7b5f0a98cecc12a023f09331d27a458080e1a124",
-      "sha256": "0b33ec8f57ed250699a0f314b59d0f9e77077d07930d50afc68c7d76a444ed50"
+      "sha256": "4a813ff5022f9fb7c503f52257fe15d1de6b6685e4ac99b3e7ffcedf0513775e"
     },
     {
       "path": "modules/egern/modules/core/SubStore.yaml",
       "source_sha256": "f913178e6d43eef09330422f0b003f096e20df6e9dfb778b71c909d1f389bd03",
       "source_manifest_sha256": "0854bdfd8f90a3b98238ea718d3d19a15d3a61a15b336b42316a7a0ae79d4fb9",
-      "sha256": "162e1dfa96f7b6ed624064f28fc5a76757131be71ee59655069edd293713d359"
+      "sha256": "30c9a669568e811d6609a460c19cd436991e75da310906ffcd8e69232967af5a"
     },
     {
       "path": "modules/egern/modules/core/iRingo.WeatherKit.Workers.srmodule",
