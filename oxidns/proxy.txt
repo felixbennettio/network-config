@@ -19,7 +19,11 @@ full:adobe-dns-4.adobe.com
 full:adobeereg.com
 full:afa7f374f51cc8991.awsglobalaccelerator.com
 full:agb9r0ad.qllfkl.com
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
 full:akmcdnoversea-tw.inter.ptqy.gitv.tv
+full:alkalicore-pa.clients.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:alt1-mtalk.google.com
 full:alt2-mtalk.google.com
 full:alt3-mtalk.google.com
@@ -629,6 +633,7 @@ full:vscode.search.windows.net
 full:vsmarketplacebadge.apphb.com
 full:vudu.com
 full:wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:weblive-hamivideo.cdn.hinet.net
 full:weblivea-hamivideo.cdn.hinet.net
 full:webvodad-hamivideo.cdn.hinet.net
@@ -21730,6 +21735,7 @@ domain:qwant.de
 domain:qwant.fr
 domain:qwant.it
 domain:qwen.ai
+domain:qwen.com
 domain:qwenlm.ai
 domain:qx.net
 domain:qxbbs.org
