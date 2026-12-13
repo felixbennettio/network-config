@@ -3,7 +3,7 @@ name: Mirror Surge modules
 on:
   workflow_dispatch:
   schedule:
-    # 04:47 UTC+8, before the GitLab 05:17 synchronization.
+    # 04:47 UTC+8.
     - cron: "47 20 * * *"
   push:
     branches: [main]

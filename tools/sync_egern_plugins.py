@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish the existing Egern plugin snapshot through private GitLab URLs."""
+"""Publish the existing Egern plugin snapshot through public static URLs."""
 from __future__ import annotations
 
 import argparse
@@ -19,6 +19,7 @@ from sync_modules import SCRIPT_RE, render_module, validate
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = "https://github.com/felixbennettio/proxy_plugins.git"
 PREFIX = "modules/egern/"
+STATIC_BASE = "https://rules.routeforge.zone"
 REPOSITORY_URL = re.compile(
     r"https://(?:cdn\.jsdelivr\.net/gh/(?:ciallothu|felixbennettio)/proxy_plugins@main/"
     r"|raw\.githubusercontent\.com/(?:ciallothu|felixbennettio)/proxy_plugins/main/)"
@@ -28,26 +29,16 @@ SUFFIXES = {".sgmodule", ".srmodule", ".yaml", ".js", ".list", ".json"}
 
 
 def render(text: str, available: set[str], yaml_module: bool = False) -> str:
+    del yaml_module
     def replace(match: re.Match) -> str:
         path = match["path"]
         if path not in available:
             raise ValueError(f"Missing plugin dependency: {path}")
-        return ("https://git.routeforge.zone/api/v4/projects/13/repository/files/"
-                + quote(PREFIX + path, safe="")
-                + "/raw?ref=main&private_token={{{GitLabToken}}}")
+        return f"{STATIC_BASE}/{quote(PREFIX + path, safe='/')}"
 
     if not REPOSITORY_URL.search(text):
         return text
-    if "GitLabToken" in text:
-        raise ValueError("Upstream uses the reserved GitLabToken argument")
-    text = REPOSITORY_URL.sub(replace, text)
-    if yaml_module:
-        if re.search(r"(?m)^compat_arguments:\s*$", text):
-            return re.sub(r"(?m)^compat_arguments:\s*$", 'compat_arguments:\n  GitLabToken: ""', text, count=1)
-        return 'compat_arguments:\n  GitLabToken: ""\n' + text
-    if re.search(r"(?m)^#!arguments\s*=", text):
-        return re.sub(r"(?m)^(#!arguments\s*=.*)$", lambda m: m[1] + ',GitLabToken:""', text, count=1)
-    return '#!arguments=GitLabToken:""\n' + text
+    return REPOSITORY_URL.sub(replace, text)
 
 
 def publish(source: Path, root: Path = ROOT) -> dict:
@@ -122,7 +113,7 @@ def publish_wloc(root: Path = ROOT) -> None:
         validate(script, "script")
         pending[path] = script
         sources.append({"url": url, "path": path, "sha256": hashlib.sha256(script).hexdigest()})
-    pending[PREFIX + "wloc.sgmodule"] = render_module(text, paths, "https://git.routeforge.zone", 13).encode()
+    pending[PREFIX + "wloc.sgmodule"] = render_module(text, paths, STATIC_BASE).encode()
     for path, content in pending.items():
         target = root / path
         target.parent.mkdir(parents=True, exist_ok=True)

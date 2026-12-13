@@ -1,7 +1,6 @@
 {
   "schema_version": 1,
-  "gitlab_project_id": 13,
-  "gitlab_base": "https://git.routeforge.zone",
+  "static_base": "https://rules.routeforge.zone",
   "modules": [
     {
       "name": "Apple天气增强",

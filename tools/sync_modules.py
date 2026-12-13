@@ -90,29 +90,22 @@ def resolve(root: Path, url: str, path: str, kind: str, name: str, fetch, previo
                       "sha256": checksum}
 
 
-def render_module(text: str, paths: dict[str, str], base: str, project_id: int) -> str:
+def render_module(text: str, paths: dict[str, str], base: str = "https://rules.routeforge.zone") -> str:
     if not SCRIPT_RE.search(text):
         return text
-    arguments = re.search(r"(?m)^#!arguments=(.*)$", text)
-    if arguments and re.search(r"(?:^|,)\s*GitLabToken(?:[:,]|$)", arguments[1]):
-        raise ValueError("Upstream already declares the reserved GitLabToken argument")
-    addition = 'GitLabToken:""'
-    if re.search(r"(?m)^#!arguments=", text):
-        text = re.sub(r"(?m)^(#!arguments=.*)$", lambda m: m[1] + "," + addition, text, count=1)
-    else:
-        text = re.sub(r"(?m)^(#!name=.*)$", lambda m: m[1] + "\n#!arguments=" + addition, text, count=1)
+    base = base.rstrip("/")
     def replace(match):
         path = paths[match["url"]]
-        target = f"{base}/api/v4/projects/{project_id}/repository/files/{quote(path, safe='')}/raw?ref=main&private_token={{{{{{GitLabToken}}}}}}"
+        target = f"{base}/{quote(path, safe='/')}"
         return match["prefix"] + target
     return SCRIPT_RE.sub(replace, text)
 
 
 def build(root: Path = ROOT, fetch=download) -> dict:
     config = json.loads((root / "modules/SOURCES.json").read_text(encoding="utf-8"))
-    base = config["gitlab_base"].rstrip("/")
-    if base != "https://git.routeforge.zone" or config["gitlab_project_id"] != 13:
-        raise ValueError("Unexpected private distribution destination")
+    base = config["static_base"].rstrip("/")
+    if base != "https://rules.routeforge.zone":
+        raise ValueError("Unexpected static distribution destination")
     status_path = root / "modules/STATUS.json"
     previous = json.loads(status_path.read_text()) if status_path.exists() else {}
     history = {item["url"]: item for item in previous.get("sources", [])}
@@ -144,7 +137,7 @@ def build(root: Path = ROOT, fetch=download) -> dict:
         pending[status["path"]] = data
         statuses.append(status)
     for module, (data, _) in resolved:
-        text = render_module(data.decode("utf-8-sig"), paths, base, config["gitlab_project_id"])
+        text = render_module(data.decode("utf-8-sig"), paths, base)
         pending["modules/" + module["filename"]] = text.encode("utf-8")
     # Nothing is written until every module and declared dependency is available.
     for path, data in pending.items():

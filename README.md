@@ -158,17 +158,18 @@ geox-url:
   geosite: https://raw.githubusercontent.com/felixbennettio/network-config/main/geox/geosite.dat
 ```
 
-## GitHub rule URLs
+## Rule URLs
 
-Use GitHub Raw file URLs in client subscriptions:
+Use either the public static mirror or GitHub Raw file URLs in client subscriptions:
 
 ```text
+https://rules.routeforge.zone/<file>
 https://raw.githubusercontent.com/felixbennettio/network-config/main/<file>
 ```
 
 Replace `<file>` with the repository-relative path, such as `ruleset/ai.list`,
 `dns/direct.list`, or `oxidns/ai.txt`. GitHub `blob` pages are HTML pages;
-use the Raw URL above when a client needs the rule file itself.
+use the static mirror or Raw URL above when a client needs the rule file itself.
 
 ## Update process
 
@@ -185,6 +186,6 @@ The workflow can also be triggered manually from GitHub Actions.
 
 Portable routing lists and their manual `<name>_add.list` inputs live in `ruleset/`. DNS-only projections remain in `dns/` and `oxidns/`.
 
-### Private Egern distribution
+### Egern distribution
 
-`modules/egern/` mirrors the existing public `felixbennettio/proxy_plugins` snapshot, preserving module behavior and source hashes. Module script/rule URLs use project 13 with a `GitLabToken` argument. Egern references supply that value through `compat_arguments.GitLabToken`; actual tokens must never be committed. `WLOC.json` records the separately mirrored Wloc module and script sources. `tools/sync_egern_plugins.py` refreshes these assets as part of the daily module workflow.
+`modules/egern/` mirrors the existing public `felixbennettio/proxy_plugins` snapshot, preserving module behavior and source hashes. Module script/rule URLs point directly to `https://rules.routeforge.zone/modules/egern/...` without requiring `GitLabToken`. `WLOC.json` records the separately mirrored Wloc module and script sources. `tools/sync_egern_plugins.py` refreshes these assets as part of the daily module workflow.

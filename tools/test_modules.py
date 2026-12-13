@@ -19,7 +19,7 @@ class ModuleMirrorTests(unittest.TestCase):
         self.script_url = "https://example.com/test.js"
         self.module = b"#!name=Test\n#!arguments=Existing:true\n[Script]\ntest = type=generic,script-path=https://example.com/test.js\n"
         self.script = b"$done({});\n"
-        self.config = {"gitlab_base": "https://git.routeforge.zone", "gitlab_project_id": 13,
+        self.config = {"static_base": "https://rules.routeforge.zone",
                        "modules": [{"name": "Test", "url": self.module_url, "filename": "Test.sgmodule", "seed_last_success": "2026-01-01"}],
                        "assets": [{"url": self.script_url, "path": asset_path(self.script_url), "sha256": hashlib.sha256(self.script).hexdigest(), "seed_last_success": "2026-01-01"}]}
         self.save("modules/upstream/Test.sgmodule", self.module)
@@ -43,12 +43,13 @@ class ModuleMirrorTests(unittest.TestCase):
             raise response
         return response
 
-    def test_complete_snapshot_encodes_paths_and_uses_argument_without_secret(self):
+    def test_complete_snapshot_rewrites_script_urls_without_token_argument(self):
         report = build(self.root, self.fetch)
         text = (self.root / "modules/Test.sgmodule").read_text()
-        self.assertIn('Existing:true,GitLabToken:""', text)
-        self.assertIn("modules%2Fscripts%2F", text)
-        self.assertIn("private_token={{{GitLabToken}}}", text)
+        self.assertIn("#!arguments=Existing:true", text)
+        self.assertIn(f"https://rules.routeforge.zone/{asset_path(self.script_url)}", text)
+        self.assertNotIn("GitLabToken", text)
+        self.assertNotIn("private_token", text)
         self.assertEqual(report["fresh_sources"], 2)
         self.assertIn("modules/Test.sgmodule", discover_published_files(self.root))
         self.assertIn(asset_path(self.script_url), discover_published_files(self.root))
@@ -102,10 +103,12 @@ class ModuleMirrorTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 public_url(url)
 
-    def test_reserved_argument_is_not_silently_overwritten(self):
-        text = "#!name=Test\n#!arguments=GitLabToken:upstream\n[Script]\nx=script-path=https://example.com/test.js\n"
-        with self.assertRaisesRegex(ValueError, "reserved"):
-            render_module(text, {}, "https://git.routeforge.zone", 13)
+    def test_render_module_preserves_existing_arguments_without_adding_token(self):
+        text = "#!name=Test\n#!arguments=Existing:upstream\n[Script]\nx=script-path=https://example.com/test.js\n"
+        rendered = render_module(text, {"https://example.com/test.js": "modules/scripts/test.js"}, "https://rules.routeforge.zone")
+        self.assertIn("#!arguments=Existing:upstream", rendered)
+        self.assertIn("script-path=https://rules.routeforge.zone/modules/scripts/test.js", rendered)
+        self.assertNotIn("GitLabToken", rendered)
 
 
 if __name__ == "__main__":
