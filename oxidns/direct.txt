@@ -12002,7 +12002,6 @@ domain:awc618.com
 domain:awcloud.com
 domain:awcn.cc
 domain:awehunt.com
-domain:awemeughun.com
 domain:awemeuglang.com
 domain:awemeugsoul.com
 domain:awemeugwave.com
