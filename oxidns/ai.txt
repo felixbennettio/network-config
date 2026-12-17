@@ -4,7 +4,6 @@
 # DOMAIN -> full:, DOMAIN-SUFFIX -> domain:, DOMAIN-KEYWORD -> keyword:.
 # IP rules are intentionally omitted because OxiDNS domain_set matches qname only.
 
-full:7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 full:ai.google.dev
 full:aicode.googleapis.com
 full:aida.googleapis.com
