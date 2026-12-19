@@ -96,7 +96,6 @@ DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,live.applicationinsights.azure.com
 DOMAIN,manifest.prod.boltdns.net
-DOMAIN,mc.yandex.net
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu
 DOMAIN,my.ippure.com
@@ -148,13 +147,8 @@ DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
 DOMAIN,rt.services.visualstudio.com
 DOMAIN,sa78gs.wpc.edgecastcdn.net
-DOMAIN,sentry.dev-my.com
-DOMAIN,sentry.mindbox.ru
-DOMAIN,sentry.rustore.ru
 DOMAIN,sni1dcb6gl.wpc.edgecastcdn.net
-DOMAIN,srch-telemeter10.g.smailru.net
 DOMAIN,staticasiafox.akamaized.net
-DOMAIN,stats.dahlmessenger.com
 DOMAIN,stdtime.gov.hk
 DOMAIN,store.ui.com.cn
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
@@ -4785,6 +4779,7 @@ DOMAIN-SUFFIX,bokepvidz.com
 DOMAIN-SUFFIX,boldgrid.com
 DOMAIN-SUFFIX,bolehvpn.net
 DOMAIN-SUFFIX,bollywoodlife.com
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,boltdns.net
 DOMAIN-SUFFIX,bonbonme.com
 DOMAIN-SUFFIX,bondagecomixxx.net
@@ -11514,6 +11509,8 @@ DOMAIN-SUFFIX,gopivotal.com
 DOMAIN-SUFFIX,gopivotal.net
 DOMAIN-SUFFIX,goporngate.com
 DOMAIN-SUFFIX,goproxing.net
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com
 DOMAIN-SUFFIX,goragay.com
 DOMAIN-SUFFIX,gordonmoore.com
 DOMAIN-SUFFIX,goreforum.com
@@ -15750,6 +15747,9 @@ DOMAIN-SUFFIX,lotsawahouse.org
 DOMAIN-SUFFIX,lotuslight.org.hk
 DOMAIN-SUFFIX,lotuslight.org.tw
 DOMAIN-SUFFIX,louisvuitton.com
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,love-sextoys.co.uk
 DOMAIN-SUFFIX,love4porn.com
@@ -18057,7 +18057,6 @@ DOMAIN-SUFFIX,nejm.org
 DOMAIN-SUFFIX,nekora.main.jp
 DOMAIN-SUFFIX,nekoslovakia.net
 DOMAIN-SUFFIX,nekoxxx.com
-DOMAIN-SUFFIX,nelreports.net
 DOMAIN-SUFFIX,nenastran.com
 DOMAIN-SUFFIX,nenitas.club
 DOMAIN-SUFFIX,nentindo.net
@@ -22544,6 +22543,7 @@ DOMAIN-SUFFIX,sgzhan.com
 DOMAIN-SUFFIX,sh-xuxingda.com
 DOMAIN-SUFFIX,sh83.xyz
 DOMAIN-SUFFIX,shadbase.com
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,shadeyouvpn.com
 DOMAIN-SUFFIX,shadow.ma
 DOMAIN-SUFFIX,shadowcomplex.com
@@ -25325,6 +25325,7 @@ DOMAIN-SUFFIX,turbobit.net
 DOMAIN-SUFFIX,turbogvideos.com
 DOMAIN-SUFFIX,turbohide.com
 DOMAIN-SUFFIX,turbopages.org
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,turborepo.org
 DOMAIN-SUFFIX,turbotax.com
 DOMAIN-SUFFIX,turkeyblocks.org
@@ -25889,6 +25890,9 @@ DOMAIN-SUFFIX,v.gd
 DOMAIN-SUFFIX,v.ps
 DOMAIN-SUFFIX,v.recipes
 DOMAIN-SUFFIX,v.roucdn
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,v2.help
 DOMAIN-SUFFIX,v2.hysteria.network
 DOMAIN-SUFFIX,v2ex.co
@@ -26077,6 +26081,7 @@ DOMAIN-SUFFIX,vepornhd.club
 DOMAIN-SUFFIX,veporno.net
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
@@ -28533,7 +28538,6 @@ DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,yamoon.club
 DOMAIN-SUFFIX,yande.re
 DOMAIN-SUFFIX,yandex-bank.net
-DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandex-team.com
 DOMAIN-SUFFIX,yandex-team.ru
 DOMAIN-SUFFIX,yandex.aero

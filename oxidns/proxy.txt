@@ -98,7 +98,6 @@ full:litvfreemobile-hichannel.cdn.hinet.net
 full:live-patreon-marketing.pantheonsite.io
 full:live.applicationinsights.azure.com
 full:manifest.prod.boltdns.net
-full:mc.yandex.net
 full:medone-education.thieme.com
 full:muse.jhu.edu
 full:my.ippure.com
@@ -150,13 +149,8 @@ full:rsshub.woodland.cafe
 full:rsshub2.asailor.org
 full:rt.services.visualstudio.com
 full:sa78gs.wpc.edgecastcdn.net
-full:sentry.dev-my.com
-full:sentry.mindbox.ru
-full:sentry.rustore.ru
 full:sni1dcb6gl.wpc.edgecastcdn.net
-full:srch-telemeter10.g.smailru.net
 full:staticasiafox.akamaized.net
-full:stats.dahlmessenger.com
 full:stdtime.gov.hk
 full:store.ui.com.cn
 full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
@@ -4787,6 +4781,7 @@ domain:bokepvidz.com
 domain:boldgrid.com
 domain:bolehvpn.net
 domain:bollywoodlife.com
+domain:bolt.new
 domain:boltdns.net
 domain:bonbonme.com
 domain:bondagecomixxx.net
@@ -11516,6 +11511,8 @@ domain:gopivotal.com
 domain:gopivotal.net
 domain:goporngate.com
 domain:goproxing.net
+domain:goq.co.jp
+domain:goqsystem.com
 domain:goragay.com
 domain:gordonmoore.com
 domain:goreforum.com
@@ -15752,6 +15749,9 @@ domain:lotsawahouse.org
 domain:lotuslight.org.hk
 domain:lotuslight.org.tw
 domain:louisvuitton.com
+domain:lovable.app
+domain:lovable.dev
+domain:lovableproject.com
 domain:lovart.ai
 domain:love-sextoys.co.uk
 domain:love4porn.com
@@ -18059,7 +18059,6 @@ domain:nejm.org
 domain:nekora.main.jp
 domain:nekoslovakia.net
 domain:nekoxxx.com
-domain:nelreports.net
 domain:nenastran.com
 domain:nenitas.club
 domain:nentindo.net
@@ -22546,6 +22545,7 @@ domain:sgzhan.com
 domain:sh-xuxingda.com
 domain:sh83.xyz
 domain:shadbase.com
+domain:shadcn.com
 domain:shadeyouvpn.com
 domain:shadow.ma
 domain:shadowcomplex.com
@@ -25327,6 +25327,7 @@ domain:turbobit.net
 domain:turbogvideos.com
 domain:turbohide.com
 domain:turbopages.org
+domain:turborepo.dev
 domain:turborepo.org
 domain:turbotax.com
 domain:turkeyblocks.org
@@ -25891,6 +25892,9 @@ domain:v.gd
 domain:v.ps
 domain:v.recipes
 domain:v.roucdn
+domain:v0.app
+domain:v0.com
+domain:v0.dev
 domain:v2.help
 domain:v2.hysteria.network
 domain:v2ex.co
@@ -26079,6 +26083,7 @@ domain:vepornhd.club
 domain:veporno.net
 domain:vercel-dns.com
 domain:vercel-status.com
+domain:vercel-storage.com
 domain:vercel.app
 domain:vercel.blog
 domain:vercel.com
@@ -28535,7 +28540,6 @@ domain:yammer.com
 domain:yamoon.club
 domain:yande.re
 domain:yandex-bank.net
-domain:yandex-metrica.ru
 domain:yandex-team.com
 domain:yandex-team.ru
 domain:yandex.aero
