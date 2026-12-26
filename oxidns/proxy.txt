@@ -2060,6 +2060,7 @@ domain:annas-archive.org
 domain:annas-archive.pk
 domain:annas-archive.se
 domain:annatam.com
+domain:anntw.com
 domain:annualpelvicexam.com
 domain:annualreviews.org
 domain:anobii.com
@@ -2695,6 +2696,7 @@ domain:asianxxxvideos.cc
 domain:asiaone.com
 domain:asiasociety.org
 domain:asiatgp.com
+domain:asiatimes.com
 domain:asiatoday.us
 domain:asjmapihost.cc
 domain:ask.com
@@ -5115,6 +5117,7 @@ domain:bunka.go.jp
 domain:bunny.net
 domain:bunnycdn.com
 domain:bunnylust.com
+domain:bunshun.jp
 domain:burningcamel.com
 domain:burstly.net
 domain:burstlyrewards.com
@@ -5652,6 +5655,7 @@ domain:cdnmail.ru
 domain:cdnmhws.cc
 domain:cdnmhwscc.vip
 domain:cdnpure.com
+domain:cdns.com.tw
 domain:cdnst.net
 domain:cdnuc.vip
 domain:cdnvideo.ru
@@ -5865,9 +5869,11 @@ domain:cherrysave.com
 domain:chess.com
 domain:chesscomfiles.com
 domain:chhongbi.org
+domain:chiangraitimes.com
 domain:chianxv.buzz
 domain:chibabank.co.jp
 domain:chibakogyo-bank.co.jp
+domain:chibanippo.co.jp
 domain:chicagolandbmw.com
 domain:chicagoncmtv.com
 domain:chicksonblackdicks.com
@@ -6006,6 +6012,7 @@ domain:chuangb15.xyz
 domain:chubbypornonly.com
 domain:chubold.com
 domain:chubun.com
+domain:chugoku-np.co.jp
 domain:chugokubank.co.jp
 domain:chuizi.net
 domain:chuneo.xyz
@@ -6297,6 +6304,7 @@ domain:cnet.co.kr
 domain:cnet.com
 domain:cnet.de
 domain:cnetfrance.fr
+domain:cnews.com.tw
 domain:cnineu.com
 domain:cnivogue.com.au
 domain:cnix-gov-cn.com
@@ -7374,6 +7382,7 @@ domain:diagrams.net
 domain:dialga.com
 domain:dialogflow.com
 domain:diamantewebcam.com
+domain:diamond.jp
 domain:diamondgirls.co.uk
 domain:diamondgirlstudio.com
 domain:dianapost.com
@@ -11065,6 +11074,7 @@ domain:globaledu.org
 domain:globaljihad.net
 domain:globalmediaoutreach.com
 domain:globalmuseumoncommunism.org
+domain:globalnewstv.com.tw
 domain:globalping.io
 domain:globalrescue.net
 domain:globalriskregulator.com
@@ -11724,6 +11734,7 @@ domain:gumroad.com
 domain:gumtree.sg
 domain:gun-world.net
 domain:gunmabank.co.jp
+domain:gunosy.com
 domain:gunsamerica.com
 domain:gunsandammo.com
 domain:guo.media
@@ -12441,6 +12452,7 @@ domain:hockeyapp.net
 domain:hoes.com
 domain:hoge.7jp.info
 domain:hojemacau.com.mo
+domain:hokkaido-np.co.jp
 domain:hokkoku.co.jp
 domain:hokuetsubank.co.jp
 domain:hokutobank.co.jp
@@ -13014,6 +13026,7 @@ domain:i-book.com
 domain:i-book.net
 domain:i-cable.com
 domain:i-cablecomm.com
+domain:i-meihua.com
 domain:i-o-u.info
 domain:i-part.com.tw
 domain:i-scmp.com
@@ -14315,6 +14328,7 @@ domain:izihost.org
 domain:izles.net
 domain:izlesem.org
 domain:izmirautodeskegitimleri.com
+domain:j-cast.com
 domain:j.mp
 domain:j2objc.org
 domain:jabcomix.com
@@ -14527,6 +14541,7 @@ domain:jayspov.net
 domain:jb.gg
 domain:jb22.lol
 domain:jbe-platform.com
+domain:jbpress.ismedia.jp
 domain:jbtalks.cc
 domain:jbtalks.com
 domain:jbtalks.my
@@ -14891,6 +14906,7 @@ domain:kamisama-maeda-lab.com
 domain:kamkombank.ru
 domain:kampalaexclusiveescorts.com
 domain:kanald.com.tr
+domain:kanaloco.jp
 domain:kanav.info
 domain:kankan.today
 domain:kannewyork.com
@@ -15149,6 +15165,7 @@ domain:knoxemm.com
 domain:ko-fi.com
 domain:koalaporn.com
 domain:kobbeatssbydredk.com
+domain:kobe-np.co.jp
 domain:kobe-pastel.com
 domain:kobo.com
 domain:kobobooks.com
@@ -15264,6 +15281,7 @@ domain:kyodonews.jp
 domain:kyodonews.net
 domain:kyofun.com
 domain:kyohk.net
+domain:kyoto-np.co.jp
 domain:kyotobank.co.jp
 domain:kyoyue.com
 domain:kyurem.com
@@ -18215,8 +18233,10 @@ domain:newrepublic.com
 domain:news.co.uk
 domain:news.com.au
 domain:news.ebc.net.tw
+domain:news.livedoor.com
 domain:news.mt.co.kr
 domain:news.net.au
+domain:news.ntv.co.jp
 domain:news.omy.sg
 domain:news.seehua.com
 domain:news.tvbs.com.tw
@@ -18240,6 +18260,7 @@ domain:newscorp.com
 domain:newscorpaustralia.com
 domain:newsdetox.ca
 domain:newsdh.com
+domain:newsdig.tbs.co.jp
 domain:newsensations.com
 domain:newsextv.com
 domain:newsexwap.com
@@ -18254,6 +18275,7 @@ domain:newsmax.in
 domain:newsmaxtv.com
 domain:newsnowfox.com
 domain:newspeak.cc
+domain:newspicks.com
 domain:newsprestigenetwork.com.au
 domain:newsprinters.co.uk
 domain:newssyndication.com
@@ -18386,6 +18408,7 @@ domain:nicomanga.jp
 domain:niconico.com
 domain:nicoseiga.jp
 domain:nicovideo.jp
+domain:nifty.com
 domain:nighost.org
 domain:night.livedoor.biz
 domain:nightclub.eu
@@ -18609,6 +18632,7 @@ domain:niosii.com
 domain:niosii.net
 domain:nipbank.ru
 domain:nirsoft.net
+domain:nishinippon.co.jp
 domain:nishinipponbank.co.jp
 domain:nist.gov
 domain:nitter.cc
@@ -19119,6 +19143,7 @@ domain:okbank.ru
 domain:okcdn.ru
 domain:okcoin.com
 domain:okinawabank.co.jp
+domain:okinawatimes.co.jp
 domain:okiwine.jp
 domain:okk.tw
 domain:okkisokuho.com
@@ -20142,6 +20167,7 @@ domain:pinterest.uk
 domain:pinterest.vn
 domain:pinterestmail.com
 domain:pintool.com
+domain:pinview.com.tw
 domain:pipii.tv
 domain:piposay.com
 domain:piraattilahti.org
@@ -20784,6 +20810,7 @@ domain:prepsure.com
 domain:presentation.new
 domain:presentationzen.com
 domain:president.ir
+domain:president.jp
 domain:presidentlee.tw
 domain:press.vin
 domain:pressria.ru
@@ -23025,6 +23052,7 @@ domain:slinginternational.com
 domain:slinkset.com
 domain:slobodnaevropa.mk
 domain:slotbitches.com
+domain:slownews.com
 domain:slutload.com
 domain:slutmoonbeam.com
 domain:sluts.xyz
@@ -23053,6 +23081,7 @@ domain:smartline.com.au
 domain:smartmailcloud.com
 domain:smartmediarep.com
 domain:smartnastran.com
+domain:smartnews.com
 domain:smartone.com
 domain:smartoneholdings.com
 domain:smartonerobotics.com
@@ -24161,6 +24190,7 @@ domain:taiwanncf.org.tw
 domain:taiwannews.com.tw
 domain:taiwanonline.cc
 domain:taiwansex.tw
+domain:taiwantimes.com.tw
 domain:taiwantoday.tw
 domain:taiwantp.net
 domain:taiwantt.org.tw
@@ -24218,6 +24248,7 @@ domain:tardigrade.io
 domain:target.com
 domain:targetimg1.com
 domain:tarkov.com
+domain:taronews.tw
 domain:tarr.uspto.gov
 domain:tascn.com.au
 domain:tasexy.com
@@ -24446,9 +24477,12 @@ domain:thai69.com
 domain:thaichix.com
 domain:thaicn.com
 domain:thaicuties.com
+domain:thaiexaminer.com
 domain:thaigirls.net
 domain:thaigirls100.net
 domain:thaiheadlines.com
+domain:thaipbsworld.com
+domain:thaipublica.org
 domain:thanksloyalty.com
 domain:thawte.com
 domain:thawte.de
@@ -24973,6 +25007,7 @@ domain:tokens.ci
 domain:tokto-motion.net
 domain:tokyo-247.com
 domain:tokyo-hot.com
+domain:tokyo-np.co.jp
 domain:tokyo-porn-tube.com
 domain:tokyo-sports.co.jp
 domain:tokyo-tosho.net
@@ -25569,6 +25604,7 @@ domain:twvid.com
 domain:twyac.org
 domain:tx.me
 domain:tx5254.com
+domain:txbiz.tv-tokyo.co.jp
 domain:txcloud.net
 domain:txdirectv.com
 domain:txmblr.com
@@ -27760,6 +27796,7 @@ domain:www.websnapr.com
 domain:www.xicons.org
 domain:www.zensur.freerk.com
 domain:www1.biz
+domain:www3.nhk.or.jp
 domain:www8-hp.com
 domain:wwwapple.com
 domain:wwwapple.net

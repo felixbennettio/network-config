@@ -55825,6 +55825,7 @@ domain:kuaishangkf.com
 domain:kuaishebao.com
 domain:kuaishiedu.com
 domain:kuaishou-gz.com
+domain:kuaishou.cn
 domain:kuaishou.com
 domain:kuaishouapp.com
 domain:kuaishouapp.net
