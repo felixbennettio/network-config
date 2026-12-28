@@ -10,6 +10,8 @@ full:api.smoot.apple.cn
 full:app.jianguoyun.com
 full:app.viayoo.com
 full:aterm.me
+full:autopatchcn.bhsr.com
+full:autopatchcn.juequling.com
 full:b23.tv
 full:cdnstatic.tencentcs.com
 full:challenges.cloudflare-cn.com
@@ -28233,6 +28235,7 @@ domain:downjoy.com
 domain:downke.com
 domain:downkr.com
 domain:downkuai.com
+domain:download.parallels.cn
 domain:downloads.ltd
 domain:downok.com
 domain:downos.com
@@ -46054,6 +46057,7 @@ domain:hybssy.com
 domain:hyc.com
 domain:hyccw.com
 domain:hycdn.cc
+domain:hycdn.cn
 domain:hycdn.com
 domain:hycet.com
 domain:hycfw.com
@@ -65111,6 +65115,7 @@ domain:newzhizao.com
 domain:newzhongyuan.com
 domain:nexanl.com
 domain:nexaparty.com
+domain:nexitech.cn
 domain:nexprint.com
 domain:next-bei.com
 domain:next-playground.com

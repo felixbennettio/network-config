@@ -9,6 +9,8 @@ DOMAIN,api.smoot.apple.cn
 DOMAIN,app.jianguoyun.com
 DOMAIN,app.viayoo.com
 DOMAIN,aterm.me
+DOMAIN,autopatchcn.bhsr.com
+DOMAIN,autopatchcn.juequling.com
 DOMAIN,b23.tv
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN,challenges.cloudflare-cn.com
@@ -28232,6 +28234,7 @@ DOMAIN-SUFFIX,downjoy.com
 DOMAIN-SUFFIX,downke.com
 DOMAIN-SUFFIX,downkr.com
 DOMAIN-SUFFIX,downkuai.com
+DOMAIN-SUFFIX,download.parallels.cn
 DOMAIN-SUFFIX,downloads.ltd
 DOMAIN-SUFFIX,downok.com
 DOMAIN-SUFFIX,downos.com
@@ -46053,6 +46056,7 @@ DOMAIN-SUFFIX,hybssy.com
 DOMAIN-SUFFIX,hyc.com
 DOMAIN-SUFFIX,hyccw.com
 DOMAIN-SUFFIX,hycdn.cc
+DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
 DOMAIN-SUFFIX,hycet.com
 DOMAIN-SUFFIX,hycfw.com
@@ -65110,6 +65114,7 @@ DOMAIN-SUFFIX,newzhizao.com
 DOMAIN-SUFFIX,newzhongyuan.com
 DOMAIN-SUFFIX,nexanl.com
 DOMAIN-SUFFIX,nexaparty.com
+DOMAIN-SUFFIX,nexitech.cn
 DOMAIN-SUFFIX,nexprint.com
 DOMAIN-SUFFIX,next-bei.com
 DOMAIN-SUFFIX,next-playground.com
