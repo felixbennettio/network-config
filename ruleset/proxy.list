@@ -55,7 +55,6 @@ DOMAIN,d3c7rimkq79yfu.cloudfront.net
 DOMAIN,dashasiafox.akamaized.net
 DOMAIN,databank.worldbank.org
 DOMAIN,datarouter.apps.netherrealm.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,deribit.cdn.prismic.io
 DOMAIN,deutschewelle.h-cdn.com
@@ -94,7 +93,6 @@ DOMAIN,linear.tv.apple.com
 DOMAIN,link.theplatform.com
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,manifest.prod.boltdns.net
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu
@@ -146,8 +144,6 @@ DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
 DOMAIN,rt.services.visualstudio.com
-DOMAIN,sa78gs.wpc.edgecastcdn.net
-DOMAIN,sni1dcb6gl.wpc.edgecastcdn.net
 DOMAIN,staticasiafox.akamaized.net
 DOMAIN,stdtime.gov.hk
 DOMAIN,store.ui.com.cn
@@ -1158,6 +1154,7 @@ DOMAIN-SUFFIX,adorevids.com
 DOMAIN-SUFFIX,adpl.org.hk
 DOMAIN-SUFFIX,adporn.cc
 DOMAIN-SUFFIX,adpornu.xyz
+DOMAIN-SUFFIX,ads.yandex
 DOMAIN-SUFFIX,adskcloud.com
 DOMAIN-SUFFIX,adskcloud.net
 DOMAIN-SUFFIX,adskeng.net
@@ -2522,6 +2519,7 @@ DOMAIN-SUFFIX,applexpo.net
 DOMAIN-SUFFIX,applezh.com
 DOMAIN-SUFFIX,applf.com
 DOMAIN-SUFFIX,applfe.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applle.com
@@ -5281,6 +5279,7 @@ DOMAIN-SUFFIX,cadduct.com
 DOMAIN-SUFFIX,cadmep.com
 DOMAIN-SUFFIX,cadoverlay.com
 DOMAIN-SUFFIX,cadren.com
+DOMAIN-SUFFIX,cafe.github.com
 DOMAIN-SUFFIX,cafepress.com
 DOMAIN-SUFFIX,cafr.ca
 DOMAIN-SUFFIX,cahr.org.tw
@@ -13721,6 +13720,7 @@ DOMAIN-SUFFIX,institut-tibetain.org
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,instructables.com
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -17979,6 +17979,7 @@ DOMAIN-SUFFIX,namgyal.org
 DOMAIN-SUFFIX,namgyalmonastery.org
 DOMAIN-SUFFIX,namu.wiki
 DOMAIN-SUFFIX,nan-net.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nantobank.co.jp
 DOMAIN-SUFFIX,nanyang.com
 DOMAIN-SUFFIX,nanyangpost.com
@@ -21568,6 +21569,7 @@ DOMAIN-SUFFIX,regex101.com
 DOMAIN-SUFFIX,regiongold.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,reimu.net
 DOMAIN-SUFFIX,reiporno.com
 DOMAIN-SUFFIX,relateiq.com
@@ -22394,7 +22396,6 @@ DOMAIN-SUFFIX,serverfault.com
 DOMAIN-SUFFIX,serverlesslibrary.net
 DOMAIN-SUFFIX,services-apple.net
 DOMAIN-SUFFIX,services-exchange.com
-DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,serviceshp.com
 DOMAIN-SUFFIX,servicetalk.io
 DOMAIN-SUFFIX,serviporno.com
@@ -23678,6 +23679,7 @@ DOMAIN-SUFFIX,starlink.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starship-ent.com
 DOMAIN-SUFFIX,starsze.icu
 DOMAIN-SUFFIX,start.com
@@ -24872,7 +24874,10 @@ DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiktok.us
 DOMAIN-SUFFIX,tiktokcdn-eu.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokcdn-us.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokcdn.com.akamaized.net
+DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokd.net
 DOMAIN-SUFFIX,tiktokd.org
 DOMAIN-SUFFIX,tiktokeu-cdn.com
@@ -24882,6 +24887,8 @@ DOMAIN-SUFFIX,tiktokrow-cdn.com
 DOMAIN-SUFFIX,tiktokshop.com
 DOMAIN-SUFFIX,tiktokstaticb.com
 DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokv.com.edgekey.net
+DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
 DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokv.us
 DOMAIN-SUFFIX,tiktokvapp.com
@@ -25923,6 +25930,7 @@ DOMAIN-SUFFIX,usus.cc
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
 DOMAIN-SUFFIX,utdstc.com
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,utopianpal.com
 DOMAIN-SUFFIX,uu-gg.com
 DOMAIN-SUFFIX,uug22.com
@@ -27529,6 +27537,7 @@ DOMAIN-SUFFIX,willyporn.com
 DOMAIN-SUFFIX,wilsoncenter.org
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl

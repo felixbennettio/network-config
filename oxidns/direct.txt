@@ -17,7 +17,6 @@ full:cdnstatic.tencentcs.com
 full:challenges.cloudflare-cn.com
 full:comet.jianguoyun.com
 full:console.gl-inet.com
-full:ctdsb.clouddiffuse.xyz
 full:dns.pub
 full:doh.pub
 full:dot.pub
@@ -4079,6 +4078,7 @@ domain:4007112366.com
 domain:4007123123.com
 domain:4007777958.com
 domain:4008-197-197.com
+domain:4008-517-517.cn
 domain:4008000000.com
 domain:4008005216.com
 domain:4008075595.com
@@ -8424,6 +8424,7 @@ domain:a18.ltd
 domain:a1coin.xyz
 domain:a21fs.com
 domain:a2dongman.com
+domain:a2z.org.cn
 domain:a4s6.com
 domain:a5.net
 domain:a5399.com
@@ -10336,6 +10337,10 @@ domain:allptt.com
 domain:allrace.com
 domain:allred.vip
 domain:allsafeip.com
+domain:allsaints.group
+domain:allsaints.site
+domain:allsaints.tv
+domain:allsaintsm.com
 domain:allsaintsmusic.com
 domain:allschool.com
 domain:allschoolcdn.com
@@ -10417,6 +10422,12 @@ domain:amaxchina.com
 domain:amayad.com
 domain:amazfit.com
 domain:amazingsys.com
+domain:amazonaws.cn
+domain:amazonaws.com.cn
+domain:amazonwebservices.cn
+domain:amazonwebservices.com.cn
+domain:amazonworkdocs.cn
+domain:amazonworkdocs.com.cn
 domain:ambassadorchina.com
 domain:amberbj.com
 domain:amberedu.com
@@ -10495,6 +10506,7 @@ domain:amzdh.com
 domain:amzkeys.com
 domain:amzmm.com
 domain:amzndns-cn.biz
+domain:amzndns-cn.cn
 domain:amzndns-cn.com
 domain:amzndns-cn.net
 domain:an1health.com
@@ -11525,6 +11537,7 @@ domain:asemi99.net
 domain:asen-pharm.com
 domain:aseoc.com
 domain:aseoe.com
+domain:asfiovnxocqpcry.com.cn
 domain:asgezhi.com
 domain:ashan.org
 domain:ashidc.com
@@ -11601,6 +11614,9 @@ domain:aso100.com
 domain:aso114.com
 domain:aso120.com
 domain:asoasm.com
+domain:asofme.com
+domain:asofone.com
+domain:asofone.xyz
 domain:asosde.com
 domain:asosoaiid.com
 domain:asp168.com
@@ -11967,7 +11983,11 @@ domain:awmote.com
 domain:aword.net
 domain:awotuan.com
 domain:awoyun.com
+domain:aws-border.cn
+domain:aws-icp-domain-manager.cn
 domain:awsamazonlab.com
+domain:awsapps.cn
+domain:awsapps.com.cn
 domain:awsdns-cn-00.com
 domain:awsdns-cn-00.net
 domain:awsdns-cn-01.biz
@@ -12100,6 +12120,7 @@ domain:awsdns-vip.com
 domain:awsonamazon.com
 domain:awspaas.com
 domain:awspony.com
+domain:awsstatic.cn
 domain:awstar.net
 domain:awtmt.com
 domain:awx1.com
@@ -12473,6 +12494,7 @@ domain:baiduwebgame.com
 domain:baiduxiaodai.com
 domain:baiduxiaoshuo.com
 domain:baiduyangguang.org
+domain:baiduyijian.com
 domain:baiduyun.com
 domain:baiduyun.wiki
 domain:baiduyuncdn.com
@@ -13073,6 +13095,7 @@ domain:barretlee.com
 domain:bartender-cn.com
 domain:bartymedical.com
 domain:baruizhushouquanyi.com
+domain:base.api.my7v.com
 domain:basechem.org
 domain:basecity.com
 domain:based-edu.com
@@ -17821,6 +17844,7 @@ domain:cddq120.com
 domain:cddscj.com
 domain:cddsgk.com
 domain:cddwlkj.com
+domain:cddyjy.com
 domain:cdeaa.com
 domain:cdedu.com
 domain:cdeledu.com
@@ -18469,6 +18493,8 @@ domain:cfsuper.com
 domain:cftcredit.com
 domain:cftea.com
 domain:cftecgroup.com
+domain:cftest5.cn
+domain:cftest6.cn
 domain:cftest7.com
 domain:cftest8.com
 domain:cftsupport.com
@@ -18549,6 +18575,7 @@ domain:cgreentown.com
 domain:cgris.net
 domain:cgrpark.com
 domain:cgrzzl.com
+domain:cgsan.com
 domain:cgsec.com
 domain:cgsfusion.com
 domain:cgsoft.net
@@ -21445,6 +21472,7 @@ domain:cloudencent.com
 domain:cloudflare-cn.com
 domain:cloudflare.fun
 domain:cloudflareanycast.net
+domain:cloudflarechina.cn
 domain:cloudflarecn.net
 domain:cloudflareglobal.net
 domain:cloudflareinsights-cn.com
@@ -21456,6 +21484,8 @@ domain:cloudflarestoragegw.com
 domain:cloudflvare.com
 domain:cloudfoshan.com
 domain:cloudfront-cn.net
+domain:cloudfront-test.cn
+domain:cloudfront.cn
 domain:cloudfuqing.com
 domain:cloudganzhou.com
 domain:cloudgap.net
@@ -24963,6 +24993,7 @@ domain:cyrx.com
 domain:cys.world
 domain:cysq.com
 domain:cystool.com
+domain:cysuo.com
 domain:cyswkj.com
 domain:cyswxa.com
 domain:cysy-cn.com
@@ -26019,6 +26050,12 @@ domain:dbscar.com
 domain:dbshop.net
 domain:dbyun.net
 domain:dc-cn.com
+domain:dc-conf-o.api.leiniao.com
+domain:dc-conf-t.api.leiniao.com
+domain:dc-o.api.leiniao.com
+domain:dc-t.api.leiniao.com
+domain:dc-uo.api.leiniao.com
+domain:dc-ut.api.leiniao.com
 domain:dc0792.com
 domain:dc625.com
 domain:dc8c1b13e8a9a886.com
@@ -28102,6 +28139,7 @@ domain:doubaninfo.com
 domain:doubanio.com
 domain:doubao-dev.com
 domain:doubao.com
+domain:doubao.link
 domain:doubaoapps.com
 domain:doubaocdn.com
 domain:doubaozhidao.com
@@ -44600,6 +44638,7 @@ domain:htths.com
 domain:httingshu.com
 domain:http-dns.com
 domain:httpcanary.com
+domain:httpdns.zhihu.com
 domain:httpsok.com
 domain:httpssl.com
 domain:htucloud.com
@@ -54561,6 +54600,7 @@ domain:kdcloud.com
 domain:kdclub.net
 domain:kdcnu.com
 domain:kdf.ink
+domain:kdgalaxy.com
 domain:kdgcsoft.com
 domain:kdhaf.com
 domain:kdhj-edu.net
@@ -61273,6 +61313,7 @@ domain:mcd.cc
 domain:mcd.cn
 domain:mcdchina.net
 domain:mcdemo.show
+domain:mcdonalds.com.cn
 domain:mcdsusan.com
 domain:mcdvisa.com
 domain:mcearnmore.com
@@ -66695,6 +66736,9 @@ domain:ntlnrtx.com
 domain:ntmlxm.com
 domain:ntmyexp.com
 domain:ntp.felixc.at
+domain:ntp.neu.edu.cn
+domain:ntp.ntsc.ac.cn
+domain:ntp.org.cn
 domain:ntp123.com
 domain:ntpcb.com
 domain:ntpcn.com
@@ -66819,6 +66863,10 @@ domain:nvzhanshen.com
 domain:nw-host.com
 domain:nw0898.com
 domain:nwbiotec.com
+domain:nwcdcloud.cn
+domain:nwcdcloud.com.cn
+domain:nwcddns.cn
+domain:nwcdinfosec.cn
 domain:nwct.me
 domain:nwdlink.com
 domain:nweon.com
@@ -70803,6 +70851,7 @@ domain:qianwa.com
 domain:qianwanku.com
 domain:qianwen.com
 domain:qianwenai.com
+domain:qianwenaiapi.com
 domain:qianxiangbank.com
 domain:qianxibj.net
 domain:qianximiye.com
@@ -71620,6 +71669,8 @@ domain:qmniu.com
 domain:qmpx.net
 domain:qmqm.net
 domain:qmrms.com
+domain:qms-report-o.api.leiniao.com
+domain:qms-report-t.api.leiniao.com
 domain:qmsea.com
 domain:qmsjmfb.com
 domain:qmtj.net
@@ -73933,6 +73984,7 @@ domain:roundyule.com
 domain:rouruan.com
 domain:roushidongwu.com
 domain:rousin.com
+domain:route53.cn
 domain:route78asia.com
 domain:router.tw
 domain:routerclub.com
@@ -74541,6 +74593,7 @@ domain:safetystatic.com
 domain:safetyvod.com
 domain:safewk.com
 domain:safround.com
+domain:sagemaker.com.cn
 domain:sagigame.net
 domain:sagsaas.com
 domain:sagw.com
@@ -80719,6 +80772,7 @@ domain:stararc-coating.com
 domain:starbaby.cc
 domain:starbaby.com
 domain:starbaysoft.com
+domain:starbucks.com.cn
 domain:starcharge.com
 domain:stardata360.com
 domain:starde.net
@@ -80742,7 +80796,6 @@ domain:starooo.com
 domain:starpainters.net
 domain:starpiao.com
 domain:starplaylet.com
-domain:starrails.com
 domain:starrevs.com
 domain:starrockinvest.com
 domain:starrtc.com
@@ -84126,6 +84179,7 @@ domain:tencentcloudga030.net
 domain:tencentcloudipv6.com
 domain:tencentcloudlab.com
 domain:tencentcloudlive.com
+domain:tencentcloudmaas.com
 domain:tencentcloudmarket.com
 domain:tencentcloudmq.com
 domain:tencentcloudns.com
