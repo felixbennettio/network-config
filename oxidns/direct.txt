@@ -6,6 +6,7 @@
 
 full:acg.tv
 full:api.blipsandchitz.me
+full:api.deepseek.com
 full:api.smoot.apple.cn
 full:app.jianguoyun.com
 full:app.viayoo.com
@@ -92388,7 +92389,6 @@ domain:wordscan.net
 domain:wordscheck.com
 domain:wordstorming.com
 domain:wordsunny.com
-domain:workbuddy.ai
 domain:workbuddy.host
 domain:workbuddy.link
 domain:workec.com

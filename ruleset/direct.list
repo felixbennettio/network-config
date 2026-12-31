@@ -4,6 +4,7 @@
 
 DOMAIN,acg.tv
 DOMAIN,api.blipsandchitz.me
+DOMAIN,api.deepseek.com
 DOMAIN,api.smoot.apple.cn
 DOMAIN,app.jianguoyun.com
 DOMAIN,app.viayoo.com
@@ -92386,7 +92387,6 @@ DOMAIN-SUFFIX,wordscan.net
 DOMAIN-SUFFIX,wordscheck.com
 DOMAIN-SUFFIX,wordstorming.com
 DOMAIN-SUFFIX,wordsunny.com
-DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workbuddy.link
 DOMAIN-SUFFIX,workec.com
