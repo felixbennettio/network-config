@@ -29680,7 +29680,6 @@ DOMAIN-SUFFIX,ecoliving168.com
 DOMAIN-SUFFIX,ecolovo.com
 DOMAIN-SUFFIX,ecom-lightapp.com
 DOMAIN-SUFFIX,ecomanbiotech.com
-DOMAIN-SUFFIX,ecombdapi.com
 DOMAIN-SUFFIX,ecombdimg.com
 DOMAIN-SUFFIX,ecombdpage.com
 DOMAIN-SUFFIX,ecombdstatic.com
@@ -111076,8 +111075,12 @@ IP-CIDR,223.255.252.0/23
 IP-CIDR,224.0.0.0/4
 IP-CIDR6,::1/128
 IP-CIDR6,2403:300::/32,no-resolve
+IP-CIDR6,2403:300:a42::/48,no-resolve
+IP-CIDR6,2403:300:a51::/48,no-resolve
 IP-CIDR6,2620:149::/32,no-resolve
+IP-CIDR6,2620:149:a44::/48,no-resolve
 IP-CIDR6,2a01:b740::/32,no-resolve
+IP-CIDR6,2a01:b740:a42::/48,no-resolve
 IP-CIDR6,2a0b:b580::/48,no-resolve
 IP-CIDR6,2a0b:b581::/48,no-resolve
 IP-CIDR6,2a0b:b582::/48,no-resolve
